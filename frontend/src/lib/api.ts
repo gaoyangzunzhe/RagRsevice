@@ -96,6 +96,13 @@ export interface RetrievedChunk {
   rerank_score?: number | null;
 }
 
+export interface ChatMessage {
+  id: string
+  role: "user" | "assistant"
+  content: string
+  createdAt?: string
+}
+
 export interface RetrievalResult {
   query: string;
   candidate_count: number;

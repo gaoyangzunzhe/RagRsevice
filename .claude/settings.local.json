@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(claude --version)",
+      "Bash(ls -la ~/.claude/skills/ 2>/dev/null || echo \"~/.claude/skills/ does not exist\")",
+      "Read(//c/Users/34084/.claude/**)",
+      "Bash(npx @anthropic-ai/claude-code --help)",
+      "Bash(npx @anthropic-ai/claude-code plugin --help)",
+      "Bash(npx @anthropic-ai/claude-code plugin marketplace list)",
+      "Bash(npx @anthropic-ai/claude-code plugin marketplace add anthropics/skills)",
+      "Bash(npx @anthropic-ai/claude-code plugin install frontend-design)",
+      "Bash(npx @anthropic-ai/claude-code plugin marketplace search frontend)",
+      "Bash(npx @anthropic-ai/claude-code plugin marketplace help)",
+      "Bash(npx @anthropic-ai/claude-code plugin list)",
+      "Bash(npx @anthropic-ai/claude-code plugin install example-skills)",
+      "Bash(npx @anthropic-ai/claude-code plugin details example-skills)",
+      "Bash(npx vue-tsc *)",
+      "Bash(npx vite *)"
+    ]
+  }
+}

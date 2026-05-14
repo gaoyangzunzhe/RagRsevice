@@ -62,13 +62,13 @@
 ### 聊天界面
 
 <p align="center">
-	<img src="img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-05-03%20035543.png" alt="聊天界面效果图" width="100%" />
+	<img src="img/Screenshot%202026-05-14%20234538.png" alt="聊天界面效果图" width="100%" />
 </p>
 
 ### 用户中心
 
 <p align="center">
-	<img src="img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-05-03%20040212.png" alt="用户中心效果图" width="100%" />
+	<img src="img/Screenshot%202026-05-14%20234550.png" alt="用户中心效果图" width="100%" />
 </p>
 
 ## 运行前准备
